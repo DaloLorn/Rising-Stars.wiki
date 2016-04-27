@@ -1,6 +1,18 @@
 (This history is based on the unfinished fanfic series 'Rule of the Stars' on the Blind Mind forums, as well as *known* SR2 canon and current ABEM canon.)
 
-###  Measurements and values
+##### Links
+
+1. [[Measurements and Values|History-of-the-(ABEM)-Galaxy#measurements-and-values]]
+
+2. [[Rise of the Ulthaar|History-of-the-(ABEM)-Galaxy#rise-of-the-ulthaar]]
+
+3. [[The Younger Races Arise|History-of-the-(ABEM)-Galaxy#the-younger-races-arise]]
+
+4. [[Mounting Tensions|History-of-the-(ABEM)-Galaxy#mounting-tensions]]
+
+***
+
+###  Measurements and Values
 BP - Before Planetfall - time before the Mission of Mercy lands on New Hope.
 
 AP - After Planetfall - time since the Mission of Mercy landed on New Hope.
