@@ -1,0 +1,129 @@
+(This history is based on the unfinished fanfic series 'Rule of the Stars' on the Blind Mind forums, as well as *known* SR2 canon and current ABEM canon.)
+
+###  Measurements and values
+BP - Before Planetfall - time before the Mission of Mercy lands on New Hope.
+
+AP - After Planetfall - time since the Mission of Mercy landed on New Hope.
+
+Year - standard Earth year
+
+Planetfall - Mission of Mercy lands on New Hope around April 06, 31330.
+
+
+***
+
+### Rise of the Ulthaar
+
+##### Cca. 20 million years BP
+
+* The 'Eternal Dream' begins as countless Atroans shed their physical bodies to exist inside a massive supercomputer on their homeworld of Atrozal.
+
+* Its leaders gone, the galaxy-spanning First Empire begins to descend into chaos. Within less than ten thousand years, there is not a single biological Atroan left in the galaxy.
+
+##### Cca. 15 million years BP
+
+* Through war, diplomacy, cultural influence and luck, the Ulthaar Empire establishes itself as a galactic superpower. It takes several millennia for the Empire to stabilize, but by the end of it, it is believed that the Ulthaar may be the next Atroans - and feared that they may follow in the Atroans' footsteps and retreat into seclusion in their home system of Orathi.
+
+* Atrozal is rediscovered. The Ulthaar choose not to disturb their predecessors, leaving them to their simulations.
+
+* In a distant galaxy, beings calling themselves 'Overlords' launch an invasion upon one of their neighbouring galaxies. The invasion is successful, and their empire now spans two separate galaxies.
+
+##### Cca. 10 million years BP
+
+* The Ulthaar Empire is in its prime.
+
+* The Overlords, having expanded into several more galaxies, attempt to invade the Atroan home galaxy. A small group of Ulthaar discovers the portal being used by the Overlord invasion force and secretly destroy it. The result is devastating for both sides: the Overlord armada is obliterated by the shockwave and the galaxy they used as a staging area is wiped clean by the subsequent radiation burst within a matter of months, but the Atroan galaxy is similarly rendered uninhabitable.
+
+* Several outlying Ulthaar colonies, receiving news of the incoming blast of radiation, manage to repurpose most of their fleet and construct additional ships to secure the galaxy in their absence before retreating into large stasis vaults to weather the storm. These forces become known as 'Keepers'; later empires will call them 'Remnants'.
+
+***
+
+### The Younger Races Arise
+
+##### Cca. 10 million years BP - cca. 100 thousand years BP
+
+* The Overlords rebuild and conquer other galaxies. A small quantity of Overlord agents is covertly delivered into the Atroan galaxy through alternative means to prevent resistance during their second invasion.
+
+* Overlord operatives cause natural disasters which destroy most of the remaining Ulthaar colonies and some of their old strongholds. The Ulthaar 'hubworlds' suffer a particularly stunning attack, their home stars being turned into singularities - but they survive due to shields and gravitational stabilizers as well as the Keeper intelligences.
+
+##### Cca. 34 thousand years BP
+
+* Civilization rises on the planet Earth in a far away galaxy.
+
+##### Earth year 2437 AD
+
+* Mission of Mercy leaves Sol system. It is the last of several ark ships sent to a planet named 'New Hope' as human life on Earth draws to an end. All of the arks pass through Overlord-created artificial wormholes and are transferred to random points in the Atroan galaxy.
+
+##### 30000-5000 BP
+
+* The Overlords create new allies and manipulate existing races, preparing to weaken the galaxy through internal strife.
+
+* The artificial construct known as 'Mono Unit-00' malfunctions and crashes on a remote planet. Attempting to recover information on its origins and purpose, it creates replicas of itself and eventually begins expanding to other worlds.
+
+##### 4719 BP
+
+* The sentient plants known as the Oko are forced to expand from their homeworld of Okus. Their expansion is slow and methodical.
+
+##### 27580 AD
+
+* Colony ship Noble Venture lands on Ruthin III. For unknown reasons, the colonists cybernetically enhance themselves and link up to their ship's computer, eventually becoming what is known as the Hoonan.
+
+##### 1500 BP-500 AP
+
+* The Nylli home star mysteriously goes supernova. The avian Nylli realize what is happening in time, and evacuate most of their population aboard huge Motherships.
+
+* The religiously fanatical Feyh and Saar receive instructions from their gods, and leave their respective homeworlds to evangelize other worlds. The Feyh use advanced technology given by the 'Old Gods' to forcibly subjugate nonbelievers, while the Saar spread a doctrine of peace and understanding. The two seem to be on good terms, however.
+
+* Hoonan are forced to expand outward due to the growing size of the Mainframe, and discover the hyperdrive. They unwittingly destroy an Oko colony, mistaking them for stubborn but decidedly non-sentient plant life. The Oko retaliate, beginning a war that neither side believes can be ended.
+
+##### 0 BP
+
+* Mission of Mercy enters Gatt system, crash-landing on Gatt II. Most of the colonists do not survive. The survivors establish a colony.
+
+##### 1 AP
+
+* Mission of Mercy captain Joseph Calder officially renames Gatt II to 'New Hope'. Later, the ship's AI, Mercy, is deactivated due to erratic behavior.
+
+##### 593 AP
+
+* In a distant corner of the galaxy, the telepathic Fasshi end their self-imposed exile on their homeworld of Faa and venture out into the galaxy due to overpopulation. Their pacifist tendencies help overcome their neighbours' innate distrust of telepaths, and their peace is undisturbed.
+
+##### 653 AP
+
+* On February 8, Terran mining vessel S.S. Prospect discovers FTL crystals on an asteroid in the Gatt system. It rushes back to New Hope as quickly as possible.
+
+##### 669 AP
+
+* Rahta farmer Zut of the Aristhi clan discovers crashed alien vessel near his farm. Initially, his calls for continued peace among the warrior people and defiance of the Clan Council are deemed unacceptable. However, when he explains the situation, the Rahta quickly begin spreading out into space.
+
+##### 695 AP
+
+* Terran ship T.P.S. Intrepid tests first hyperdrive on January 2. The test is a complete success.
+
+* Terran Defense Force is formed.
+
+* Terran expansion into nearby systems begins.
+
+##### 697 AP
+
+* Intrepid's captain Thomas Wildman resigns his commission. This comes as a blow to the fledgling TDF, but its growth continues due to a fear of possible alien attack.
+
+* First contact between Rahta and Fasshi. The warlike Rahta quickly attempt to conquer the Fasshi - outlying colonies are lost, but a desperate defense and the Fasshi talent for persuasion manages to bring the fighting to a stalemate.
+
+##### 704 AP
+
+* TDF starts losing funding as no aliens are encountered.
+
+* Wildman agrees to rejoin TDF to strengthen it. Intrepid is refitted, and encounters an Oko ship on its first mission. Mistaken for a Hoonan craft, the ship fends off the Oko's attack and manages to establish a dialogue with the Mother Stalk through the disabled vessel.
+
+* First contact between Terrans and Hoonan is followed almost immediately by peace between the Hoonan and Oko.
+
+##### 706 AP
+
+* One of the few surviving Ulthaar colonies is awakened by a failsafe mechanism when the stasis pods run out of power.
+
+##### 722 AP
+
+* The C'k'tnilit enter the Atroan galaxy, fleeing from an unknown enemy. The few pieces of information that filter through to the supercomputer on Atrozal convince it that Atrozal is at risk, prompting it to pull the Atroans from their simulations and begin preparing to defend the galaxy against this new threat.
+
+* The first of the Vanguard are sent by the Overlords through small, temporary wormholes, to create and stabilize a larger rift for the main invasion fleet to arrive.
