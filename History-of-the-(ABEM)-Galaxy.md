@@ -68,6 +68,10 @@ Planetfall - Mission of Mercy lands on New Hope around April 06, 31330.
 
 * Colony ship Noble Venture lands on Ruthin III. For unknown reasons, the colonists cybernetically enhance themselves and link up to their ship's computer, eventually becoming what is known as the Hoonan.
 
+***
+
+### Mounting Tensions
+
 ##### 1500 BP-500 AP
 
 * The Nylli home star mysteriously goes supernova. The avian Nylli realize what is happening in time, and evacuate most of their population aboard huge Motherships.
