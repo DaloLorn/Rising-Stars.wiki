@@ -138,8 +138,12 @@ Planetfall - Mission of Mercy lands on New Hope around April 06, 31330.
 
 * One of the few surviving Ulthaar colonies is awakened by a failsafe mechanism when the stasis pods run out of power.
 
+##### 718 AP
+
+* The Bluuhbi, first of the Vanguard, are sent by the Overlords through small, temporary wormholes, to create and stabilize a larger rift for the main invasion fleet to arrive. Instead of the typical subjugation parties sent to rapidly establish a beachhead, the Bluuhbi bring a trio of Harvesters with a modest escort fleet. The third Harvester is specially modified for Ringworld assembly and colonization; it takes a mere four years to break down the planets in their star system and assemble the Ringworld, dismantling the colony ship in the process.
+
 ##### 722 AP
 
 * The C'k'tnilit enter the Atroan galaxy, fleeing from an unknown enemy. The few pieces of information that filter through to the supercomputer on Atrozal convince it that Atrozal is at risk, prompting it to pull the Atroans from their simulations and begin preparing to defend the galaxy against this new threat.
 
-* The first of the Vanguard are sent by the Overlords through small, temporary wormholes, to create and stabilize a larger rift for the main invasion fleet to arrive.
+* More of the Vanguard arrive in a similar fashion as the Bluuhbi.
