@@ -126,6 +126,10 @@ Planetfall - Mission of Mercy lands on New Hope around April 06, 31330.
 
 * First contact between Rahta and Fasshi. The warlike Rahta quickly attempt to conquer the Fasshi - outlying colonies are lost, but a desperate defense and the Fasshi talent for persuasion manages to bring the fighting to a stalemate.
 
+##### 703 AP
+
+* Late in the year, the recently subjugated Alipha are dispatched into the Atroan galaxy to pave a way for the Vanguard. Instead, the expeditionary force goes rogue - the arrival of the Vanguard is delayed by almost fifteen years, while the Aliphan scientists prepare to weather the incoming storm; the entire civilization dedicates itself to developing advanced technology to detect and close Overlord portals before any substantial forces can arrive.
+
 ##### 704 AP
 
 * TDF starts losing funding as no aliens are encountered.
