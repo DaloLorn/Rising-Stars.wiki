@@ -138,9 +138,27 @@ Planetfall - Mission of Mercy lands on New Hope around April 06, 31330.
 
 * First contact between Terrans and Hoonan is followed almost immediately by peace between the Hoonan and Oko.
 
+* Later that year, a Hoonan scout encounters a Feyh crusader. The ensuing first contact scenario is abruptly terminated when the Hoonan refuse to convert to their religion - as is the Hoonan ship itself. A few days later, Intrepid encounters the same warship. Unable to penetrate the vessel's shielding, it barely manages to jump into hyperspace in one piece; the Feyh ship is too slow to pursue.
+
+* War officially begins between a Terran-Hoonan coalition and the Feyh as the latter launch a crusade into Hoonan space.
+
+##### 705 AP
+
+* A malfunctioning Mono drone emerges from an unstable wormhole on New Hope. Analysis of the unit reveals its point of origin and destination; a Terran diplomatic cruiser ferries the Mono to his intended destination. The Mono display some token amount of gratitude, but request that the organics leave them alone.
+
+* Feyh forces make several successful pushes into Coalition territory. The heavy shielding bestowed upon them by their Shrines allows them to outlast anything the Coalition sends at them, but attrition and increasing resistance gradually slows their advance down to a halt.
+
+* A Saar Evangelizer cruiser carrying several missionaries arrives at an Oko colony. Their efforts to spread their religion to the Oko and Hoonan fail due to the centralized nature of their societies, but contact with the Terrans results in a small but growing religious community in Terran space.
+
 ##### 706 AP
 
 * One of the few surviving Ulthaar colonies is awakened by a failsafe mechanism when the stasis pods run out of power.
+
+* Late in the year, Intrepid encounters a Nylli township. It turns out the Nylli Alliance is also at war with the Feyh, and they reluctantly agree to assist the Coalition for the duration of the conflict.
+
+##### 708 AP
+
+* Dissection of a crippled Feyh warship allows the Hoonan to develop shielding technology of their own. While inferior to the Shrines, this technology allows the Coalition to start pushing the Feyh out of their space.
 
 ##### 718 AP
 
