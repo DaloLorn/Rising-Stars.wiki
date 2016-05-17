@@ -1,3 +1,3 @@
 Big list of subpages:
 
-* [[ArmorDesignIntentions]]
+* [[Armor Design Intentions]]
