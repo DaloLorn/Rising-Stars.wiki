@@ -11,3 +11,9 @@ Lighter than Plate, because (I don't know the because, but it should have one), 
 
 ## Reactive Armor
 Supposed to be good against missiles etc, what are the tradeoffs compared to plate and WHY did we choose those tradeoffs?
+
+## Quantum Armor
+Phase-shifted neutronium, with most of the HP and damage resist but without the mass cost.
+Intended to enable a very high HP quick moving vessel?
+Balanced by high labor cost to ensure they're a long term investment, and the loss of such a vessel should prevent it reoccurring?
+Maint. cost on armor hexes prevents building up a large reserve of these ships without a huge economic advantage.
