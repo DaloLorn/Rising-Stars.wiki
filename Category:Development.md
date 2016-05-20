@@ -1,4 +1,4 @@
 Pages pertaining to the development of the mod.
 
-    * [[Design Intentions]]
-    * [[Brainstorming and Crazy Ideas]]
+* [[Design Intentions]]
+* [[Brainstorming and Crazy Ideas]]
