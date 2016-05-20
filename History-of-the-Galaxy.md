@@ -2,13 +2,13 @@
 
 ##### Links
 
-1. [[Measurements and Values|History-of-the-(ABEM)-Galaxy#measurements-and-values]]
+1. [[Measurements and Values|History-of-the-Galaxy#measurements-and-values]]
 
-2. [[Rise of the Ulthaar|History-of-the-(ABEM)-Galaxy#rise-of-the-ulthaar]]
+2. [[Rise of the Ulthaar|History-of-the-Galaxy#rise-of-the-ulthaar]]
 
-3. [[The Younger Races Arise|History-of-the-(ABEM)-Galaxy#the-younger-races-arise]]
+3. [[The Younger Races Arise|History-of-the-Galaxy#the-younger-races-arise]]
 
-4. [[Mounting Tensions|History-of-the-(ABEM)-Galaxy#mounting-tensions]]
+4. [[Mounting Tensions|History-of-the-Galaxy#mounting-tensions]]
 
 ***
 
