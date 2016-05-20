@@ -1,0 +1,1 @@
+Pages containing information about the ingame behavior of various objects and entities.
