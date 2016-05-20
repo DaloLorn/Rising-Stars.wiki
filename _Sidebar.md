@@ -4,4 +4,5 @@
         * [[Brainstorming and Crazy Ideas]]
     * [[Universe|Category:Lore]]
         * [[History of the Galaxy]]
+        * [[Races|Inhabitants of the Galaxy]]
     * [[Gameplay|Category:Gameplay]]
