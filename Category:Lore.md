@@ -1,3 +1,3 @@
 Pages pertaining to the universe and its inhabitants.
 
-* [[History of the Galaxy]
+* [[History of the Galaxy]]
