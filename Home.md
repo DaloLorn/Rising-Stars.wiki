@@ -1,7 +1,7 @@
-Homey. :P
+Rising Stars (formerly Alternate Balance Expansion Mod) is a large-scale mod intended to expand and improve upon various elements of SR2's gameplay.
 
-[[History of the Galaxy|History-of-the-Galaxy]]
+[[Development|Category:Development]]
 
-[[Design Intentions]]
+[[Universe|Category:Lore]]
 
-[[Brainstorming and Crazy Ideas]]
+[[Gameplay|Category:Gameplay]]
