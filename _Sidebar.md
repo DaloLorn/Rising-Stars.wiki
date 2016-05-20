@@ -1,0 +1,7 @@
+* [[Rising Stars Wiki|Home]]
+    * [[Development|Category:Development]]
+        * [[Design Intentions]]
+        * [[Brainstorming and Crazy Ideas]]
+    * [[Universe|Category:Lore]]
+        * [[History of the Galaxy]]
+    * [[Gameplay|Category:Gameplay]]
