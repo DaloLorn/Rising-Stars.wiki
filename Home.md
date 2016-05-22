@@ -1,7 +1,7 @@
 Rising Stars (formerly Alternate Balance Expansion Mod) is a large-scale mod intended to expand and improve upon various elements of SR2's gameplay.
 
-[[Development|Category:Development]]
+[[Development|Category_Development]]
 
-[[Universe|Category:Lore]]
+[[Universe|Category_Lore]]
 
-[[Gameplay|Category:Gameplay]]
+[[Gameplay|Category_Gameplay]]
