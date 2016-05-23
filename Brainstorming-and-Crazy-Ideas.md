@@ -10,6 +10,9 @@ For extra credit and a massive coding headache (possibly even impossible) make t
 
 Analysis: Would have been doable if not for Particle Lances and Warheads.
 
+  Honestly that's good though, don't want something to be uncounterable
+  -- Darloth
+
 ---
 
 Intergalactic artillery cannon:
