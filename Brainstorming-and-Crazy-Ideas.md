@@ -19,3 +19,21 @@ Intergalactic artillery cannon:
 Would take heavy scripting, but a planetary cannon that spawns an uncontrollable ship that's basically just a self-destruct device and a rocket motor and maybe a layer of basic armor, and hurls it at the target.  Said target can and probably should be in a different star system, but since it's an actual ship being used as a projectile, it can be intercepted by anything along the way.
 
 Analysis: Exceeds coder skill level.
+
+
+---
+
+Progenitor tech tree ideas: 
+* Missile / torpedo / something launchers with inter-system range.
+* A triggerable ability that fires a laser at every enemy vessel in moderate range.
+* A triggerable ability that suspends your ships in an invulnerable stasis field for 120 seconds...
+* Singularity Ripcords - teleport fleet to any system with a black hole, for a fixed FTL cost.
+* (v. difficult implementation) Chronoclone projector - doubles your support ships with clones of themselves from another timeline. (They should ideally then go away after a while, and not cost any maint while they're around... or maybe infinite duration but drains energy - though that would all be even harder to code.)
+* Temporal flux projector - hits another fleet with a debuff that reduces combat efficiency to 50% and immediately reduces velocity and acceleration to 50% of current.
+* Gravitic distortion shields - flat 20% chance to ignore projectiles or laser hits.
+* Micro-warpgates - designable combat ships can deploy into active gate, becoming stationary but otherwise unchanged in combat strength. Less size restrictions than gate stations, but still has to touch front and back ends.
+* Semi-newtonian space-time keels - Instant acceleration up to a certain speed - thrust applies as normal past that, but deceleration to that speed is much increased, and then it can instantly change direction once it's down to there. 
+
+---
+
+Stellar Converter - secret project somewhere near lasers / hyperdense lasers.  Must be used when very near a sun, has medium range so that it can't hit the edge of the gravity well, does gigantic laser damage and can target planets.
