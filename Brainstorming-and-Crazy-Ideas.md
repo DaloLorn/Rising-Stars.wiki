@@ -24,9 +24,9 @@ Analysis: Exceeds coder skill level.
 ---
 
 Progenitor tech tree ideas: 
-* Missile / torpedo / something launchers with inter-system range.
-* A triggerable ability that fires a laser at every enemy vessel in moderate range.
-* A triggerable ability that suspends your ships in an invulnerable stasis field for 120 seconds...
+* Semi autonomous high-c munitions - Missile / torpedo / something launchers with inter-system range.
+* Warp Prism - A triggerable ability that fires a laser at every enemy vessel in moderate range.
+* Stasis Field - A triggerable ability that suspends your ships in an invulnerable stasis field for 120 seconds...
 * Singularity Ripcords - teleport fleet to any system with a black hole, for a fixed FTL cost.
 * (v. difficult implementation) Chronoclone projector - doubles your support ships with clones of themselves from another timeline. (They should ideally then go away after a while, and not cost any maint while they're around... or maybe infinite duration but drains energy - though that would all be even harder to code.)
 * Temporal flux projector - hits another fleet with a debuff that reduces combat efficiency to 50% and immediately reduces velocity and acceleration to 50% of current.
