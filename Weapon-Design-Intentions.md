@@ -66,3 +66,29 @@ Torpedoes should not cost a lot of supplies, because that doesn't give them a us
 ** Torpedoes should kill anything that can't get up close to them, but especially fleets of smaller ships.  Torpedoes should be okay against raiders if the raiders are slow enough for the torpedo projectile to actually catch up with them.
 
 * Supports should not get typical torpedoes, but they should get Plasma Bombs - These fire in a salvo of 5 or so, have massive spread with large AoE, and moderate range, then a really long reload.  They shouldn't cost a huge amount of supplies either, less than dumbfire rockets or indeed any sort of rockets... maybe about as many as mass drivers, but they should have a much longer cycle time.  These are the weapons you want your raiders to have when you want a bombing strike against large numbers of smaller craft.  The visual effect of this should be half a dozen big projectiles scattering all over your fleet not aimed at anything in particular, and then breaking into space-filling clouds of explosions.
+
+# Advanced Weapons
+
+## Hyper Dense Lasers
+
+These should add significant armor piercing to lasers without losing their 100% accuracy.  On flagships they should do maybe 90% of the DPS of basic lasers, but be on a ripple-style attack pattern, maybe 0.5 pulse, 4 shots per salvo, then a 3 second reload.  Each of those 0.5 pulses should do double or triple the laser damage of basic lasers, enough to punch through any armor that isn't anti-energy specific.
+
+* Unlocking Hyper-Dense lasers should also grant a passive boost to support lasers, either giving them a second 1.5 second pulse or reducing the downtime or something like that.
+
+## Plasma Cannons
+
+Not sure how to tweak the base weapon system, but unlocking the node should also give a passive buff to all torpedoes, making them ALSO do lasting plasma damage-over-time to all their targets.
+
+## Muon Cannons
+
+These should be more accurate than normal mass drivers and penetrate armor much MUCH better - amp up that side of them as it's hard to see in the vanilla game. Make them skip the first two or three tiles of any basic armor, and skip at LEAST one of any specialized armors.  The counters to muon cannons should ideally be lots of shields.
+
+Could passively increase Support mass driver's penetration and accuracy a little bit, just generally improve them slightly.  Don't think supports should get Muons specifically.
+
+## Shock Missiles
+
+I've never worked out why these were added.  I've never ever had a problem cracking shields, so a missile that mostly only does that just doesn't seem worthwhile... however, for what it's worth, maybe this should just be a modifier node that upgrades all your missiles to do more shield damage or something?  I don't know here.
+
+## Other Stuff
+
+No ideas yet.
