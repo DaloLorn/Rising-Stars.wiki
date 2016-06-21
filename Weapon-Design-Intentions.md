@@ -31,7 +31,7 @@ Missiles come in two versions, long range or short range.  These versions should
 
 Their DPS should be higher than any of the other basic weaponry (perhaps 100% of a fully accurate mass driver for long range, 120% of that for rockets?), but their supply costs should be at least double that of a mass driver.  They require very low (none?) power requirements and their launchers are not heavy, making them excellent for hit and run ships, especially those with shields rather than armor.
 
-** Missiles should penetrate armor by doing enough damage to blow right through it, leaving a good hole for other hits to exploit.
+    * Missiles should penetrate armor by doing enough damage to blow right through it, leaving a good hole for other hits to exploit.
 
 * Support missiles should only be the long range type, and they should be pretty similar except they are just less good.  Can you think of any differentiator here?  Missiles are pretty much missiles.  I'd make support missiles do the exact same warhead damage per hexsize, but fire less often to get to their balance point (less efficient but more reliable autoloaders or something).  This naturally makes them good against bigger things too.
 
@@ -44,7 +44,9 @@ Mass Drivers are worse than other basic tier weapons because they have travel ti
 
 Best DPS against large targets or close range
 Come with no-tech-required modifiers (or just a separate weapon system?) to choose between long range, high accuracy, long cooldown, or short range, low accuracy, low cooldown.
+
 Potential: Could make mass drivers on flagships be mode-switchable, add an ability to the fleet to toggle on or off a given status.  When the status is on, mass drivers are slow firing but accurate, when the status is off, inaccurate but rapid fire.  Difficult, microy (could we automate this? Perhaps the ability is autofire, fairly short range, so it triggers itself if anything gets into really short range, then expires... that could work), but would make mass drivers very cool and give them a nice differentiator they currently don't have.  They'd still suck vs moving targets, but being able to use a brawling fleet to suddenly be a railgun sniper fleet has LOTS of potential in my opinion.
+Edit: I believe this is doable with some fancy footwork on the Effector's OnTrigger.  At that point we have both the originating object, the effector itself, and also the target.  We can check the range as well as the nominal range of the gun in question, and add/remove a status from the ship at this point, and the status has an AddModifier hook that changes the spread and reload rate of railguns on that ship.  Since the OnTrigger happens before the actual gun fires, this status change -should- work even if you have lots of railguns of different sizes, although that could also cause significant lag depending on how much weight adding/removing a status several times a gameloop is.  Alternatively it might only apply to the next shot, and will apply to all guns so I'm unsure.  Alternatively, we could make this a new weapon system and limit it to one per ship, but I don't like that idea - let's test the autostatus first.
 
 Mass drivers cost supplies, but not as much as missiles.  Mass drivers require power, but not as much as lasers.  Mass drivers are slightly heavier than missiles, but also more resistant to damage than the other two weapon types.  They are intended for big tough ships with armor that get close to things and blast them.
 
