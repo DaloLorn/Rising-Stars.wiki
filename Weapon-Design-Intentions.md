@@ -31,7 +31,7 @@ Missiles come in two versions, long range or short range.  These versions should
 
 Their DPS should be higher than any of the other basic weaponry (perhaps 100% of a fully accurate mass driver for long range, 120% of that for rockets?), but their supply costs should be at least double that of a mass driver.  They require very low (none?) power requirements and their launchers are not heavy, making them excellent for hit and run ships, especially those with shields rather than armor.
 
-    * Missiles should penetrate armor by doing enough damage to blow right through it, leaving a good hole for other hits to exploit.
+* Missiles should penetrate armor by doing enough damage to blow right through it, leaving a good hole for other hits to exploit.
 
 * Support missiles should only be the long range type, and they should be pretty similar except they are just less good.  Can you think of any differentiator here?  Missiles are pretty much missiles.  I'd make support missiles do the exact same warhead damage per hexsize, but fire less often to get to their balance point (less efficient but more reliable autoloaders or something).  This naturally makes them good against bigger things too.
 
