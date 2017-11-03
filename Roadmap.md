@@ -46,4 +46,4 @@ This outlines the current plans for the mod's development. Its thoroughness and 
 
     - Various singleplayer or multiplayer scenarios or galaxy layouts (might be sprinkled throughout previous releases)
 
-    - Tutorial revamp, probably tying into the campaign above (I'm hoping to give each race a couple of missions at minimum, so that gives me plenty of time to introduce the quirks of each species; Mono may wind up having the 'basic' tutorial due to being the first race to start up)
+    - Tutorial revamp, probably tying into the campaign above (I'm hoping to give each race a couple of missions at minimum, so that gives me plenty of time to introduce the quirks of each species; Mono may wind up having the 'basic' tutorial due to being the first race to get on their feet chronologically)
