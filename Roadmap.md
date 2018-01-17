@@ -22,7 +22,7 @@ This outlines the current plans for the mod's development. Its thoroughness and 
 
     - Various Bluuhbi fixes and improvements
 
-    - First release to be simultaneously accessible to both Steam and non-Steam users through the newly-developed [SR2 Mod Manager](http://moddb.com/mods/alternate-balance-expansion-mod/sr2modmanager010)
+    - First release to be simultaneously accessible to both Steam and non-Steam users through the newly-developed [SR2 Mod Manager](http://www.moddb.com/mods/alternate-balance-expansion-mod/downloads/sr2modmanager-010)
 
 * 1.3.0 (TBA, hopefully Q1 2018)
 
