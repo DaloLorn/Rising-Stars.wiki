@@ -10,11 +10,19 @@ This outlines the current plans for the mod's development. Its thoroughness and 
 
     - Return of boarding parties
 
-* 1.2.1 (TBA, hopefully Winter 2017)
+* 1.2.1 (January 2018)
 
-    - Reworked cargo resources, converting some of them to secondary global resources
+    - Reworked cargo resources, converting most of them to secondary global resources
 
     - Reworked orbitals using a combination of a GalCiv3-esque core-module system and standalone orbitals
+
+    - Revamped planetary defenses that can *actually threaten* an invading force
+
+    - FXAA antialiasing
+
+    - Various Bluuhbi fixes and improvements
+
+    - First release to be simultaneously accessible to both Steam and non-Steam users through the newly-developed [SR2 Mod Manager](http://moddb.com/mods/alternate-balance-expansion-mod/sr2modmanager010)
 
 * 1.3.0 (TBA, hopefully Q1 2018)
 
@@ -22,7 +30,7 @@ This outlines the current plans for the mod's development. Its thoroughness and 
 
     - Another Vanguard race emphasizing industrial capacity and attrition warfare, capable of rapidly replacing lost ships and losing them just as easily
 
-* 1.3.1 (TBA; hopefully a month or two after 1.3.0, if at all)
+* 1.3.1 (hopefully a month or two after 1.3.0, if at all)
 
     - Hopefully resume the Power/FTL revamp initiated back in ABEM 0.5.0
 
