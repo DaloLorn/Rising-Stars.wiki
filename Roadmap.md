@@ -10,7 +10,7 @@ This outlines the current plans for the mod's development. Its thoroughness and 
 
     - Return of boarding parties
 
-* 1.2.1 (January 2018)
+* 1.2.1 (early February 2018)
 
     - Reworked cargo resources, converting most of them to secondary global resources
 
@@ -24,9 +24,9 @@ This outlines the current plans for the mod's development. Its thoroughness and 
 
     - First release to be simultaneously accessible to both Steam and non-Steam users through the newly-developed [SR2 Mod Manager](http://www.moddb.com/mods/alternate-balance-expansion-mod/downloads/sr2modmanager-010)
 
-* 1.3.0 (TBA, hopefully Q1 2018)
+* 1.3.0 (The Khalerii Endeavour, hopefully Q1 2018)
 
-    - Restore sensors (hopefully), hybridize with Solariens' submod (it'll probably be released by then!) to get AI improvements, galaxy rescaling and maybe a few other things
+    - Restore sensors (hopefully), hybridize with Shores of Infinity to get AI improvements, galaxy rescaling and probably a few other things
 
     - Another Vanguard race emphasizing industrial capacity and attrition warfare, capable of rapidly replacing lost ships and losing them just as easily
 
@@ -34,13 +34,13 @@ This outlines the current plans for the mod's development. Its thoroughness and 
 
     - Hopefully resume the Power/FTL revamp initiated back in ABEM 0.5.0
 
-* 1.4.0 (TBA, hopefully Q2 or early Q3 2018)
+* 1.4.0 (Mass Shadows, hopefully Q2 or early Q3 2018)
 
     - Add another Vanguard race with a focus on subspace and gravitational manipulation
 
     - Add some form of hero system (might delay until 2.0.0)
 
-* 2.0.0 (TBA, hopefully by 2019)
+* 2.0.0 (Vengeance of the Overlords, hopefully by 2019)
 
     - Overlord invasion
 
