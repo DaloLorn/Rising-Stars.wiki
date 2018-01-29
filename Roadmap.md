@@ -34,7 +34,7 @@ This outlines the current plans for the mod's development. Its thoroughness and 
 
     - Hopefully resume the Power/FTL revamp initiated back in ABEM 0.5.0
 
-* 1.4.0 (Mass Shadows, hopefully Q2 or early Q3 2018)
+* 1.4.0 (Situational Gravity, hopefully Q2 or early Q3 2018)
 
     - Add another Vanguard race with a focus on subspace and gravitational manipulation
 
