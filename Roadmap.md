@@ -2,7 +2,7 @@
 
 This outlines the current plans for the mod's development. Its thoroughness and accuracy are both questionable - take this all with a grain of salt.
 
-* 1.2.0 (Coming of the Vanguard, 26.10.2017 - WE ARE HERE)
+* 1.2.0 (Coming of the Vanguard, 26.10.2017)
 
     - Restores the Bluuhbi, finally restoring all of ABEM's content
 
@@ -10,7 +10,7 @@ This outlines the current plans for the mod's development. Its thoroughness and 
 
     - Return of boarding parties
 
-* 1.2.1 (early February 2018)
+* 1.2.1 (04.02.2017 - WE ARE HERE)
 
     - Reworked cargo resources, converting most of them to secondary global resources
 
