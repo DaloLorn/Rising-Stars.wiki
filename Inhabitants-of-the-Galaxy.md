@@ -15,6 +15,8 @@ The various species and factions that exist in the galaxy. (Will fill in over ti
     * [[Overlords]]
     * [[Vanguard]]
         * [[Bluuhbi Coalition]]
+        * [[Khalerii Union]]
+        * [[Nejjul'har Assembly]]
 * [[Alipha Foundation]]
 * [[Atroan Network]]
 * [[C'k'tnilit Refuge]]
