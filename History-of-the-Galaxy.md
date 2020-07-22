@@ -10,6 +10,8 @@
 
 4. [[Mounting Tensions|History-of-the-Galaxy#mounting-tensions]]
 
+5. [[The Vanguard War|History-of-the-Galaxy#the-vanguard-war]]
+
 ***
 
 ###  Measurements and Values
@@ -193,6 +195,8 @@ Planetfall - Mission of Mercy lands on New Hope around April 06, 31330.
 * First contact between Ulthaar Dominion and Fasshi Republic. The Ulthaar leadership commits a limited expeditionary force to help repel the Rahta.
 
 * Feyh Communion launches a second crusade against the JDC and its allies, forcing a stalemate on the Rahta front.
+
+### The Vanguard War
 
 ##### 722 AP
 
