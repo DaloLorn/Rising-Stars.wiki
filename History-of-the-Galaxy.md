@@ -160,12 +160,76 @@ Planetfall - Mission of Mercy lands on New Hope around April 06, 31330.
 
 * Dissection of a crippled Feyh warship allows the Hoonan to develop shielding technology of their own. While inferior to the Shrines, this technology allows the Coalition to start pushing the Feyh out of their space.
 
+##### 710 AP
+
+* The Feyh are forced to abandon their crusade into Coalition space.
+
+* The Nylli Alliance formally joins the Joint Defense Coalition.
+
+##### 711 AP
+
+* Border skirmishes start between the Feyh Communion and Mono Collective, with inconclusive results.
+
+##### 712 AP
+
+* Mono Collective develops shielding technology. Skirmishing continues, but neither side seems interested in all-out war yet.
+
+* Rahta forces begin making significant progress towards Faa.
+
+##### 714 AP
+
+* First contact between JDC scouts and Fasshi Republic. The Fasshi promptly request aid against the Rahta and membership in the JDC. The latter request is denied out of concern over their telepathic capabilities.
+
+##### 716 AP
+
+* JDC forces finish forcing Rahta troops from Fasshi space.
+
+* The Bluuhbi, first of the Vanguard, are sent by the Overlords through small, temporary wormholes, to create and stabilize a larger rift for the main invasion fleet to arrive. Instead of the typical subjugation parties sent to rapidly establish a beachhead, the Bluuhbi bring a trio of Harvesters with a modest escort fleet. The third Harvester is specially modified for ringworld assembly and colonization; it takes a mere two years to break down the planets in their star system and assemble the ringworld, dismantling the colony ship in the process.
+
 ##### 718 AP
 
-* The Bluuhbi, first of the Vanguard, are sent by the Overlords through small, temporary wormholes, to create and stabilize a larger rift for the main invasion fleet to arrive. Instead of the typical subjugation parties sent to rapidly establish a beachhead, the Bluuhbi bring a trio of Harvesters with a modest escort fleet. The third Harvester is specially modified for Ringworld assembly and colonization; it takes a mere four years to break down the planets in their star system and assemble the Ringworld, dismantling the colony ship in the process.
+* Alipha scouts locate a Bluuhbi ringworld under construction. Their initial attacks are unsuccessful, but force the Bluuhbi onto the defensive.
+
+* First contact between Ulthaar Dominion and Fasshi Republic. The Ulthaar leadership commits a limited expeditionary force to help repel the Rahta.
+
+* Feyh Communion launches a second crusade against the JDC and its allies, forcing a stalemate on the Rahta front.
 
 ##### 722 AP
 
+* As the Oko Unity and Mono Collective enter the Second Great War, both Rahta and Feyh governments are forced to admit defeat and withdraw to their own space. The JDC is too worn out from the conflict, and its enemies too heavily fortified, to press into enemy territory. Consequently, the Rahta and Feyh are able to start rebuilding.
+
 * The C'k'tnilit enter the Atroan galaxy, fleeing from an unknown enemy. The few pieces of information that filter through to the supercomputer on Atrozal convince it that Atrozal is at risk, prompting it to pull the Atroans from their simulations and begin preparing to defend the galaxy against this new threat.
 
+* First contact between Alipha Foundation and JDC.
+
+* First contact between JDC and Bluuhbi Coalition.
+
+* Alipha Foundation enlists the aid of the Ulthaar Dominion.
+
 * More of the Vanguard arrive in a similar fashion as the Bluuhbi.
+
+##### 723 AP
+
+* A reluctant JDC enters the Bluuhbi War.
+
+* The Khalerii finish securing their beachhead and turn their attention outward.
+
+* Khalerii forces make significant inroads against the Bluuhbi, stalling their portal stabilization project.
+
+* Atroan Network begins constructing defense stations on the outskirts of the galaxy. Their purpose remains unclear, but most Atroan commanders show neither patience nor mercy in securing the resources they require. Several outlying JDC outposts are destroyed in the ensuing conflict.
+
+* C'k'tnilit forces find themselves at odds with the rest of the galaxy as they seize resources for their exodus by any means necessary - be they diplomatic or military.
+
+##### 725 AP
+
+* Nejjul'har Assembly launches a surprise attack against both Vanguard empires and the Alipha. Fearing a third Feyh crusade, JDC forces refuse to push any further away from their home territory, leaving only a token force to assist the Alipha.
+
+* Atroan defense stations come under attack from unidentified alien ships. The means of their arrival in the galaxy remains unclear, but they show a singleminded determination to destroy the Atroan stations at any cost. Consequently, the Atroan Network redoubles its efforts to defend their stations, starting to ignore the other races and their petty conflicts.
+
+* C'k'tnilit exodus is halted by the loss of several Beacons. Unable to advance to the next galaxy, they grow increasingly desperate to rebuild their lost equipment in time to flee. Upon learning of the attacks on the Atroan stations, they dispatch whatever forces they can spare to provide assistance.
+
+##### 728 AP
+
+* Bluuhbi Coalition suffers several crippling defeats. They are forced to reorient from summoning the Overlords to simply surviving the enemy onslaught.
+
+* Khalerii Union abandons its own portal-stabilizing efforts in favor of crushing Bluuhbi and Nejjul'har resistance.
